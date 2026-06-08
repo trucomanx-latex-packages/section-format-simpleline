@@ -18,6 +18,7 @@
 \DeclareStringOption[black]{RuleColor}
 \DeclareStringOption[1em]{AfterPretitleSpace}
 \DeclareStringOption[0pt]{BeforeRuleSpace}
+\DeclareStringOption[4pt]{RuleTickness}
 
 % Procesa las opciones del paquete
 \ProcessKeyvalOptions*
@@ -44,10 +45,10 @@
 \parbox[t]{\SectionFormatSimpleLineWidth}{{\bfseries\thesection}}%
 \hspace{\SectionFormatSimpleLine@AfterPretitleSpace}%
 \parbox[t]{\dimexpr\textwidth+0em-\SectionFormatSimpleLineWidth-\SectionFormatSimpleLine@AfterPretitleSpace\relax}{#1}%
-\vspace*{-1ex}% %
+\vspace*{-1.0ex}% %
 \vspace*{\SectionFormatSimpleLine@BeforeRuleSpace}%
 \newline%
-{\color{\SectionFormatSimpleLine@RuleColor}\titlerule[4pt]}%
+{\color{\SectionFormatSimpleLine@RuleColor}\titlerule[\SectionFormatSimpleLine@RuleTickness]}%
 }
 %[\vspace{0ex}]%% after
 
@@ -63,10 +64,10 @@
 {0em}
 {%
 #1%
-\vspace*{-1ex}% %
+\vspace*{-1.0ex}% %
 \vspace*{\SectionFormatSimpleLine@BeforeRuleSpace}%
 \newline%
-{\color{\SectionFormatSimpleLine@RuleColor}\titlerule[4pt]}
+{\color{\SectionFormatSimpleLine@RuleColor}\titlerule[\SectionFormatSimpleLine@RuleTickness]}
 }
 %[\vspace{0ex}]%% after
 

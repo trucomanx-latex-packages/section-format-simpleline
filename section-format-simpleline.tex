@@ -32,10 +32,11 @@
 
 
 \usepackage[
-TitleColor=red,
-RuleColor=green,
+TitleColor=red!50!black,
+RuleColor=blue!50!black,
 BeforeRuleSpace=0pt,
-AfterPretitleSpace=10pt
+AfterPretitleSpace=10pt,
+RuleTickness=4pt
 ]{section-format-simpleline}
 \usepackage{lipsum}
 \usepackage{comment}
@@ -126,10 +127,11 @@ The next code generates a section format like the used in this document.
 
 \begin{lstlisting}[style=mystyle]
 \usepackage[
-TitleColor=red,
-RuleColor=green,
+TitleColor=red!50!black,
+RuleColor=blue!50!black,
 BeforeRuleSpace=0pt,
-AfterPretitleSpace=10pt
+AfterPretitleSpace=10pt,
+RuleTickness=4pt
 ]
 {section-format-simpleline}
 \end{lstlisting}
@@ -163,7 +165,7 @@ The \lipsum[1][1-4]
 \section{First title section}
 The \lipsum[1-2]
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Second title section}
+\section{Second title section with a long size to test how it works in this scenario}
 The \lipsum[1-2]
 
 
